@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Wilaya d’Aflou</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f6f8;
+}
+
+.header{
+    background:linear-gradient(135deg,#ff9800,#ff5722);
+    color:white;
+    padding:20px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:15px;
+    padding:15px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    padding:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    margin:0;
+    color:#ff5722;
+}
+
+.card p{
+    color:#555;
+    font-size:14px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:8px 15px;
+    background:#ff9800;
+    color:white;
+    text-decoration:none;
+    border-radius:20px;
+    font-size:13px;
+}
+.btn:hover{
+    background:#e68900;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    Wilaya d’Aflou – Informations Générales
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h3>📍 Localisation</h3>
+        <p>Aflou est une ville située au sud de la wilaya de Laghouat, sur les Hauts Plateaux.</p>
+        <a class="btn" href="https://www.google.com/maps?q=Aflou" target="_blank">Voir sur la carte</a>
+    </div>
+
+    <div class="card">
+        <h3>👥 Population</h3>
+        <p>La population d’Aflou est majoritairement jeune, avec une forte activité agricole.</p>
+    </div>
+
+    <div class="card">
+        <h3>🌦️ Climat</h3>
+        <p>Climat semi-aride : hivers froids ❄️ et étés modérés 🌤️.</p>
+    </div>
+
+    <div class="card">
+        <h3>🌾 Activités</h3>
+        <p>Élevage, agriculture céréalière et commerce local.</p>
+    </div>
+
+    <div class="card">
+        <h3>🏫 Infrastructures</h3>
+        <p>Écoles, hôpital, établissements de formation et administrations publiques.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
